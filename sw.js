@@ -1,11 +1,10 @@
-const CACHE = 'abjad-v1';
+const CACHE = 'abjad-v2';
 const ASSETS = [
   './',
   './index.html',
-    './manifest.webmanifest',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
+  './manifest.webmanifest',
+  './icon.svg',
+  './icon-maskable.svg',
 ];
 
 self.addEventListener('install', e => {
